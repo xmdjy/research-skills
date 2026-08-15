@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research-Area-Survey"
+  short_description: "构建可核查的科研方向地图、基线与研究空白"
+  default_prompt: "Use $research-area-survey 帮我调研 XXX 方向"
