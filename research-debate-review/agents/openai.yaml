@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Debate Review"
+  short_description: "用证据驱动的单 Agent Debate 审查科研方案"
+  default_prompt: "Use $research-debate-review 以 GUI Agent 推理与评测专家身份，针对指定实验设计与我进行 debate。"
+
+policy:
+  allow_implicit_invocation: false
